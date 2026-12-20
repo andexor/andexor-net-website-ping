@@ -7,7 +7,7 @@ name = "andexor-net-website-ping"
 version = "1.0.0"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi<0.166",
+    "fastapi<0.169",
     "pip-licenses>=6.0.1",
     "python-multipart",
 ]
